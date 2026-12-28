@@ -17,9 +17,9 @@ I am Chillampally Deekshith, a BBA graduate from ICFAI Foundation for Higher Edu
 | [Instagram Reach Explainer](instagram-reach/README.md) | Tell small creators why their reach moved | Product plan |
 | [Zepto basket growth](zepto-basket/README.md) | Help first. Pay for rewards only if the maths works | Growth plan and prototype |
 | [QuickBite at scale](quickbite-scale/README.md) | Find what breaks first when a food app grows 400 times | System design brief |
-| [AI customer support strategy](ai-support-strategy/README.md) | The reply is not the resolution | Product strategy |
+| [AI customer support strategy](ai-support-strategy/README.md) | Resolved. But where is the lamp? | Strategy and prototype |
 | [Zomato order funnel](zomato-funnel/README.md) | Why a test can say “success” while orders fall | Funnel analysis and test plan |
-| [Uber Find My Ride](uber-find-my-ride/README.md) | The pickup pin is the hidden cause | User research |
+| [Uber Find My Ride](uber-find-my-ride/README.md) | Your driver is at the pin. You are across the road. | User research and prototype |
 
 ## Apps I built
 
