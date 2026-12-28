@@ -12,9 +12,9 @@ I am Chillampally Deekshith, a BBA graduate from ICFAI Foundation for Higher Edu
 | [VitaFit Connect](vitafit-connect/README.md) | Keep people exercising by giving them company | Product plan and prototype |
 | [H&M shopping journey](hm-shopping-journey/README.md) | Make it easier to find a T-shirt and add it to the bag | App review and prototype |
 | [Airbnb India growth](airbnb-india/README.md) | Fix trust first, then grow | Growth plan and prototype |
-| [PulseReel Pulse Check](pulsereel-pulse-check/README.md) | Pause the push, not the person | Product plan |
+| [PulseReel Pulse Check](pulsereel-pulse-check/README.md) | Pause the push, not the person | Product plan and demo |
 | [Nykaa shopping teardown](nykaa-teardown/README.md) | I tried to buy one body lotion | App review and prototype |
-| [Instagram Reach Explainer](instagram-reach/README.md) | Tell small creators why their reach moved | Product plan |
+| [Instagram Reach Explainer](instagram-reach/README.md) | Tell small creators if their reach really dropped, and why | Product plan and demo |
 | [Zepto basket growth](zepto-basket/README.md) | Help first. Pay for rewards only if the maths works | Growth plan and prototype |
 | [QuickBite at scale](quickbite-scale/README.md) | Find what breaks first when a food app grows 400 times | System design brief |
 | [AI customer support strategy](ai-support-strategy/README.md) | Resolved. But where is the lamp? | Strategy and prototype |
