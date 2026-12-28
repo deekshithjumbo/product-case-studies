@@ -16,9 +16,9 @@ I am Chillampally Deekshith, a BBA graduate from ICFAI Foundation for Higher Edu
 | [Nykaa shopping teardown](nykaa-teardown/README.md) | I tried to buy one body lotion | App review |
 | [Instagram Reach Explainer](instagram-reach/README.md) | Tell small creators why their reach moved | Product plan |
 | [Zepto basket growth](zepto-basket/README.md) | Help people build a fuller basket without pressure | Growth plan |
-| [QuickBite at scale](quickbite-scale/README.md) | Plan a food app's jump from 5,000 to 2 million users | System design brief |
+| [QuickBite at scale](quickbite-scale/README.md) | Find what breaks first when a food app grows 400 times | System design brief |
 | [AI customer support strategy](ai-support-strategy/README.md) | The reply is not the resolution | Product strategy |
-| [Zomato order funnel](zomato-funnel/README.md) | Find where hungry people give up | Funnel analysis |
+| [Zomato order funnel](zomato-funnel/README.md) | Why a test can say “success” while orders fall | Funnel analysis and test plan |
 | [Uber Find My Ride](uber-find-my-ride/README.md) | The pickup pin is the hidden cause | User research |
 
 ## Apps I built
