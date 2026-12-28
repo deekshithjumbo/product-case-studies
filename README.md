@@ -1,1 +1,33 @@
-# product-case-studies
+# Product case studies
+
+I am Chillampally Deekshith, a BBA graduate from ICFAI Foundation for Higher Education, exploring product roles. I studied product management with Airtribe. These are 12 of my case studies. Each page covers the problem, what I did, the main decision, pictures of the work and what is not proven yet.
+
+**[See my full portfolio](https://chillampally-deekshith.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/chillampally-deekshith-351119436)
+
+## Case studies
+
+| Project | In one line | Type |
+|---|---|---|
+| [Weekly feedback summary](feedback-summary/README.md) | Turn 50 customer comments into one weekly email | AI workflow |
+| [VitaFit Connect](vitafit-connect/README.md) | Keep people exercising by giving them company | Product plan and prototype |
+| [H&M shopping journey](hm-shopping-journey/README.md) | Make it easier to find a T-shirt and add it to the bag | App review and prototype |
+| [Airbnb India growth](airbnb-india/README.md) | Fix trust first, then grow | Growth plan and prototype |
+| [PulseReel Pulse Check](pulsereel-pulse-check/README.md) | Pause the push, not the person | Product plan |
+| [Nykaa shopping teardown](nykaa-teardown/README.md) | I tried to buy one body lotion | App review |
+| [Instagram Reach Explainer](instagram-reach/README.md) | Tell small creators why their reach moved | Product plan |
+| [Zepto basket growth](zepto-basket/README.md) | Help people build a fuller basket without pressure | Growth plan |
+| [QuickBite at scale](quickbite-scale/README.md) | Plan a food app's jump from 5,000 to 2 million users | System design brief |
+| [AI customer support strategy](ai-support-strategy/README.md) | The reply is not the resolution | Product strategy |
+| [Zomato order funnel](zomato-funnel/README.md) | Find where hungry people give up | Funnel analysis |
+| [Uber Find My Ride](uber-find-my-ride/README.md) | The pickup pin is the hidden cause | User research |
+
+## Apps I built
+
+| App | In one line | Links |
+|---|---|---|
+| Split with Friends | Settle a group trip without the awkward reminders | [Open the app](https://split-with-friends-ed9h.vercel.app) · [See the code](https://github.com/deekshithjumbo/split-with-friends) |
+| WorkRadar | See who on the team is stuck, on one screen | [Open the app](https://workradar-chi.vercel.app) · [See the code](https://github.com/deekshithjumbo/workradar) |
+
+## About the numbers
+
+These are learning projects. I do not work for, and am not connected to, the companies named here. Targets and estimates are labelled on each page, and some projects use fictional companies or practice data.
